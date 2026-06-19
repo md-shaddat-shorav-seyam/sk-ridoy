@@ -1,0 +1,308 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+  }
+
+  body {
+	font-family: 'Montserrat Alternates', sans-serif;
+	background-image: url(asset/img/ZA\ 1903.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+
+  }
+
+  .navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 50px;
+	background-color: #ffffff;
+  }
+
+  .navbar a {
+	text-decoration: none;
+	font-size: 20px;
+	color: black;
+	font-weight: bold;
+	margin: 0 20px;
+  }
+
+  .navbar a:hover {
+	color: blue;
+	text-decoration: none;
+  }
+
+  .icon {
+	display: flex;
+	align-items: center;
+  }
+
+  .icon i {
+	font-size: 20px;
+	margin: 0 10px;
+	color: rgb(146, 133, 133);
+  }
+
+  .button1 {
+	border: none;
+	padding: 10px 20px;
+	border-radius: 5px;
+	background-color: #000000;
+	color: white;
+	font-size: 16px;
+	cursor: pointer;
+  }
+
+  .banner {
+	text-align: center;
+	padding: 150px 0;
+	background-image: url('asset/img/out.jpg');
+	background-size: cover;
+	color: white;
+  }
+
+  .hero_text {
+	font-weight: bolder;
+	max-width: 600px;
+	margin-left: -0px;
+	margin-top: -30px;
+  }
+
+  .hero_text h1 {
+	font-weight: bolder;
+	font-size: 36px;
+	margin-bottom: 30px;
+  }
+
+  .hero_text p {
+	font-weight: bolder;
+	font-size: 18px;
+	margin-bottom: 30px;
+  }
+
+  .hero_text button {
+	border: none;
+	padding: 10px 20px;
+	border-radius: 5px;
+	background-color: #000c0e;
+	color: white;
+	font-size: 16px;
+	cursor: pointer;
+	box-shadow: 0 4px #999;
+	font-weight: bolder;
+  }
+
+  .wrap {
+	max-width: 800px;
+	margin: auto;
+	text-align: center;
+	padding: 50px 0;
+  }
+
+  .wrap h1 {
+	font-weight: bolder;
+	font-family: 'Black Ops One', cursive;
+	color: #183b77;
+  }
+
+  .wrap p {
+	font-weight: bolder;
+	font-size: 18px;
+	margin: 20px 0;
+  }
+
+
+
+
+  .wrap3 h2 {
+	font-weight: bolder;
+	font-family: 'Black Ops One', cursive;
+	color: #183b77;
+	margin: 20px 0;
+  }
+
+  .wrap3 p {
+	font-weight: bolder;
+	font-size: 18px;
+	margin: 20px 0;
+  }
+
+  .wrap2 {
+	max-width: 800px;
+	margin: auto;
+	text-align: center;
+	padding: 50px 0;
+	display: flex;
+	justify-content: space-around;
+  }
+
+  .wrap2 img {
+	margin: 20px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	transition: transform 0.3s ease-in-out;
+  }
+
+  .wrap2 img:hover {
+	transform: scale(1.1);
+  }
+
+  .wrap3 {
+	max-width: 800px;
+	margin: auto;
+	text-align: center;
+	padding: 50px 0;
+	flex: 1;
+  }
+
+  .button3 {
+	border: none;
+	padding: 10px 20px;
+	border-radius: 15px;
+	background-color: #000000;
+	color: white;
+	font-size: 15px;
+	font-weight: bolder;
+	cursor: pointer;
+	box-shadow: 0 6px #999;
+  }
+
+  .footer {
+	background-color: #000;
+	color: white;
+	padding: 30px 0;
+  }
+
+  .footer a {
+	color: white;
+	margin-right: 20px;
+  }
+
+.button3:hover {background-color: rgb(26, 26, 83)}
+
+.button3:active {
+  background-color: #404240;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+}
+
+.banner button:hover {background-color: rgb(26, 26, 83)}
+
+.banner button:active {
+	background-color: #404240;
+	box-shadow: 0 5px #666;
+	transform: translateY(4px);
+  }
+
+  .service_box{
+    
+    height: 115px;
+    width: 1380px;
+    
+}
+
+.service_TEXT {
+        font-size: 25px;
+        margin: auto;
+        margin-top: 30px;
+        font-weight: bold;
+}
+
+
+.service_list{
+    height: 190px;
+    width: 1380px;
+   display: flex;
+   padding-left: 125px;
+   
+}
+
+.service1{
+    margin-left: 60px;
+    width: 320px;
+    height: 124px;
+    text-align: center;
+    
+}
+
+.service2{
+    width: 320px;
+    height: 124px;
+    text-align: center;
+    color: white;
+    background-color: blue;
+   
+}
+
+.service3{
+    width: 320px;
+    height: 124px;
+    text-align: center;
+   
+}
+
+
+
+.card-text { font-weight: bolder;
+color: #183b77;}
+
+.card-title { font-weight: bolder;
+	color: #000000;}
+
+	.card-animation {
+		transition: transform 0.3s ease-in-out;
+	  }
+  
+	  .card-animation:hover {
+		transform: scale(1.05);
+	  }
+
+.carousel { size: 40px;}
+
+.more { background-color: rgb(245, 241, 241);
+color: rgb(79, 18, 192);
+font-weight: bold; 
+border-radius: 1px;
+margin-left: 1150px;
+border-color: #000;}
+
+.card {
+	border: 5px solid #28a745;
+	border-radius: 15px;
+	background-color: rgb(252, 252, 252);
+	box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+}
+
+.card-img-top {
+	height:250px ;
+	width: 100px;
+	border-radius:;
+	margin: 10px auto;
+}
+
+.card-body {
+	padding: 30px;
+}
+
+.card-title {
+	font-size: 24px;
+	color: rgb(255, 0, 0);
+	margin-bottom: 10px;
+}
+
+.card-text {
+	font-size: 16px;
+	color: #050501;
+	margin-bottom: 20px;
+}
+
+.icon {
+	display: flex;
+	justify-content: center;
+}
+
+.btn-outline-dark {
+	margin-right: 10px;
+}
